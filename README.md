@@ -11,4 +11,4 @@ Legal pages for the Android game **Chick Chase** by UR Developers.
 
 To put the pages online: **Settings > Pages > Deploy from a branch > `main` / `(root)` > Save**.
 
-The Privacy Policy describes a build for players aged 13+, with optional Facebook login and online saving through Unity, and with no ads or analytics of our own. Update it before releasing a build that changes any of these.
+The Privacy Policy describes a build for players aged 13+, with optional Google Play Games login and online saving through Unity, and with no ads or analytics of our own. Update it before releasing a build that changes any of these.
